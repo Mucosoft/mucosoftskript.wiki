@@ -1,0 +1,1 @@
+Mucosoft Skripti, Mucosoft Minecraft Sunucusu'nda bulunan bir skripttir. Hem sunucuda, hem Discord sunucusunda bot olarak çalışmaktadır.
